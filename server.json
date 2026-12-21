@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sialkhq/caretaky",
+  "title": "Caretaky",
+  "description": "Clean, tidy and look after your Mac from your AI app, through the Caretaky app (Pro).",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.caretaky.com",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sialkhq/caretaky-mcp/releases/download/v1.0.0/caretaky-mcp-1.0.0.mcpb",
+      "fileSha256": "a4911f462cf1aeaf0d100b1ab5998aaa9ff0005990345df356da61a86a8ffcfc",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/sialkhq/caretaky-mcp",
+    "source": "github"
+  }
+}

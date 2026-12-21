@@ -1,0 +1,23 @@
+{
+  "name": "caretaky",
+  "version": "1.0.0",
+  "description": "Clean, tidy and look after your Mac from Claude, through the Caretaky app: free up space, find what you can remove, tidy your Downloads, check battery and SSD health, and undo anything from History. Needs Caretaky with Pro installed on the Mac.",
+  "author": {
+    "name": "Sialk",
+    "email": "hello@sialk.net",
+    "url": "https://www.sialk.net"
+  },
+  "homepage": "https://www.caretaky.com",
+  "license": "MIT",
+  "keywords": [
+    "mac",
+    "macos",
+    "cleaner",
+    "disk space",
+    "storage",
+    "junk",
+    "leftovers",
+    "memory",
+    "quarantine"
+  ]
+}

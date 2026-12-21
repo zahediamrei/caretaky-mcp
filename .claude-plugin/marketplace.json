@@ -1,0 +1,17 @@
+{
+  "name": "sialk",
+  "owner": {
+    "name": "Sialk",
+    "email": "hello@sialk.net"
+  },
+  "metadata": {
+    "description": "Sialk's plugins for Claude: Caretaky, the Mac cleaner you can run from Claude."
+  },
+  "plugins": [
+    {
+      "name": "caretaky",
+      "source": "./plugins/caretaky",
+      "description": "Clean and look after your Mac from Claude, through the Caretaky app. Needs Caretaky with Pro."
+    }
+  ]
+}

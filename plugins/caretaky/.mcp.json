@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "caretaky": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/bin/caretaky-mcp"
+    }
+  }
+}

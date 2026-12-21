@@ -1,0 +1,3 @@
+*.mcpb
+# The plugin manifests live in .claude-plugin folders; keep them even where a global ignore drops .claude-*.
+!.claude-plugin
