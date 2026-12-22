@@ -9,9 +9,13 @@ SIGNED_BY_DEVELOPER='anchor apple generic and certificate 1[field.1.2.840.113635
 start() {
     server="$1/Contents/MacOS/caretaky-mcp"
     [ -x "$server" ] || return 1
-    codesign --verify --strict -R="identifier \"com.sialk.caretaky\" and $SIGNED_BY_DEVELOPER" "$1" 2>/dev/null || return 1
-    codesign --verify --strict -R="identifier \"com.sialk.caretaky.mcp\" and $SIGNED_BY_DEVELOPER" "$server" 2>/dev/null || return 1
-    exec "$server"
+    # com.brcl.caretaky since 3.1.1; com.sialk.caretaky before it.
+    for id in com.brcl.caretaky com.sialk.caretaky; do
+        codesign --verify --strict -R="identifier \"$id\" and $SIGNED_BY_DEVELOPER" "$1" 2>/dev/null || continue
+        codesign --verify --strict -R="identifier \"$id.mcp\" and $SIGNED_BY_DEVELOPER" "$server" 2>/dev/null || return 1
+        exec "$server"
+    done
+    return 1
 }
 
 for app in "/Applications/Caretaky.app" "$HOME/Applications/Caretaky.app"; do
@@ -19,7 +23,7 @@ for app in "/Applications/Caretaky.app" "$HOME/Applications/Caretaky.app"; do
 done
 
 # Installed somewhere else: ask Spotlight. Read into a variable first, so the server keeps this script's stdin.
-found=$(mdfind "kMDItemCFBundleIdentifier == 'com.sialk.caretaky'" 2>/dev/null)
+found=$(mdfind "kMDItemCFBundleIdentifier == 'com.brcl.caretaky' || kMDItemCFBundleIdentifier == 'com.sialk.caretaky'" 2>/dev/null)
 set -f
 IFS='
 '
