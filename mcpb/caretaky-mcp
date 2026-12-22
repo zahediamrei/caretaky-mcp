@@ -1,16 +1,16 @@
 #!/bin/sh
 # Starts Caretaky's MCP server from the Caretaky app installed on this Mac.
-# This script only finds the app and checks that it, and the server inside it, are signed by Sialk
+# This script only finds the app and checks that it, and the server inside it, are signed by its developer
 # with a Developer ID certificate issued by Apple. The app does everything else, including checking
 # Caretaky Pro on every request.
 
-SIGNED_BY_SIALK='anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] and certificate leaf[field.1.2.840.113635.100.6.1.13] and certificate leaf[subject.OU] = "F5777AHCW6"'
+SIGNED_BY_DEVELOPER='anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] and certificate leaf[field.1.2.840.113635.100.6.1.13] and certificate leaf[subject.OU] = "F5777AHCW6"'
 
 start() {
     server="$1/Contents/MacOS/caretaky-mcp"
     [ -x "$server" ] || return 1
-    codesign --verify --strict -R="identifier \"com.sialk.caretaky\" and $SIGNED_BY_SIALK" "$1" 2>/dev/null || return 1
-    codesign --verify --strict -R="identifier \"com.sialk.caretaky.mcp\" and $SIGNED_BY_SIALK" "$server" 2>/dev/null || return 1
+    codesign --verify --strict -R="identifier \"com.sialk.caretaky\" and $SIGNED_BY_DEVELOPER" "$1" 2>/dev/null || return 1
+    codesign --verify --strict -R="identifier \"com.sialk.caretaky.mcp\" and $SIGNED_BY_DEVELOPER" "$server" 2>/dev/null || return 1
     exec "$server"
 }
 
@@ -31,5 +31,5 @@ for app in $found; do
     esac
 done
 
-echo "Caretaky with its AI tools isn't installed on this Mac, or its copy isn't signed by Sialk. Get it at https://www.caretaky.com" >&2
+echo "Caretaky with its AI tools isn't installed on this Mac, or its copy isn't signed by its developer. Get it at https://www.caretaky.com" >&2
 exit 1

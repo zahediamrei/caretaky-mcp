@@ -4,11 +4,11 @@
   "display_name": "Caretaky",
   "version": "1.0.0",
   "description": "Clean, tidy and look after your Mac from your AI app, through the Caretaky app. Needs Caretaky with Pro.",
-  "long_description": "Connects your AI app to Caretaky, a Mac app by Sialk. Ask it to free up space, find old files you could remove, tidy your Downloads, explain what is using memory, check your battery and SSD, or undo a clean. Caretaky does the work with its own safety rules: system files, cloud files and your Keep list are refused, what the AI suggests waits for your approval, and moved items stay in Caretaky's Quarantine for 7 days with Restore. The AI sees names, sizes, dates and owning apps, never what is inside files. Needs Caretaky (https://www.caretaky.com) with Pro installed on the Mac.",
+  "long_description": "Connects your AI app to Caretaky, a Mac app by Busy Road. Ask it to free up space, find old files you could remove, tidy your Downloads, explain what is using memory, check your battery and SSD, or undo a clean. Caretaky does the work with its own safety rules: system files, cloud files and your Keep list are refused, what the AI suggests waits for your approval, and moved items stay in Caretaky's Quarantine for 7 days with Restore. The AI sees names, sizes, dates and owning apps, never what is inside files. Needs Caretaky (https://www.caretaky.com) with Pro installed on the Mac.",
   "author": {
-    "name": "Sialk",
-    "email": "hello@sialk.net",
-    "url": "https://www.sialk.net"
+    "name": "Busy Road",
+    "email": "hi@brcl.uk",
+    "url": "https://www.brcl.uk"
   },
   "homepage": "https://www.caretaky.com",
   "support": "https://www.caretaky.com",

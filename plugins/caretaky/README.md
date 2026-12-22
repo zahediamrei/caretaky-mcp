@@ -1,6 +1,6 @@
 # Caretaky for Claude
 
-Clean and look after your Mac from Claude. This plugin connects Claude to **Caretaky**, a Mac app by Sialk, so you can ask Claude to free up space, find old files you could remove, tidy your Downloads, explain what's using memory, or undo a clean, and Caretaky does the work with its own safety rules.
+Clean and look after your Mac from Claude. This plugin connects Claude to **Caretaky**, a Mac app by Busy Road, so you can ask Claude to free up space, find old files you could remove, tidy your Downloads, explain what's using memory, or undo a clean, and Caretaky does the work with its own safety rules.
 
 ## What you need
 
@@ -27,15 +27,15 @@ You can also just ask in your own words; Claude uses Caretaky's tools directly.
 
 ## What this plugin runs, sends and fetches
 
-- It runs one small script, `bin/caretaky-mcp`, which finds Caretaky on your Mac (in Applications, or through Spotlight), checks with macOS `codesign` that it is the real Caretaky signed by Sialk, and starts the MCP server inside the app.
-- That server talks only to the Caretaky app on your Mac, over a local connection. Nothing is sent to Sialk or anyone else.
+- It runs one small script, `bin/caretaky-mcp`, which finds Caretaky on your Mac (in Applications, or through Spotlight), checks with macOS `codesign` that it is the real Caretaky signed by its developer, and starts the MCP server inside the app.
+- That server talks only to the Caretaky app on your Mac, over a local connection. Nothing is sent to us or anyone else.
 - Claude sees file names, paths, sizes, dates and which app a file belongs to, never what's inside a file.
 - It fetches nothing from the internet.
 
 ## Privacy
 
-Caretaky runs on your Mac. This plugin and Caretaky's MCP server send no data anywhere; what Claude sees stays in your conversation with Claude. Sialk's privacy policy: https://www.caretaky.com/privacy
+Caretaky runs on your Mac. This plugin and Caretaky's MCP server send no data anywhere; what Claude sees stays in your conversation with Claude. Busy Road's privacy policy: https://www.caretaky.com/privacy
 
 ## Licence
 
-The files in this plugin are MIT licensed (see LICENSE). Caretaky itself is a paid app by Sialk LTD.
+The files in this plugin are MIT licensed (see LICENSE). Caretaky itself is a paid app by Busy Road Creative Limited.
